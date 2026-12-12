@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CPMS — College Placement Management System
 
 A centralized portal for placement drives, automatic eligibility checking,
@@ -211,3 +212,6 @@ navigation stays honest instead of linking to a broken screen.
   not the security control — the backend is.
 - Login returns the same message for an unknown email and a wrong password, so
   the form cannot be used to discover valid college addresses.
+=======
+# College-Placement-Management-System
+>>>>>>> 61be2c82c3c63da5750a8a1b280db634ac592253

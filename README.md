@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CPMS — College Placement Management System
 
 A centralized portal for placement drives, automatic eligibility checking,
